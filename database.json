@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": 3,
+      "name": "Bob",
+      "email": "bob@gmail.com",
+      "age": 20
+    },
+    {
+      "id": 5,
+      "name": "Rahul",
+      "email": "rahul@gmail.com",
+      "age": 22
+    },
+    {
+      "id": 70,
+      "name": "Yash",
+      "email": "Yash@gmail.com",
+      "age": 22
+    },
+    {
+      "id": 71,
+      "name": "Raj",
+      "email": "raj@gmail.com",
+      "age": 20
+    },
+    {
+      "id": 72,
+      "name": "Pranav",
+      "email": "pranav@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 73,
+      "name": "Rohit",
+      "email": "rohit@gmail.com",
+      "age": 24
+    },
+    {
+      "id": 74,
+      "name": "Sai",
+      "email": "sai@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 79,
+      "name": "Raj",
+      "email": "raj@gmail.com",
+      "age": 20
+    },
+    {
+      "id": 96,
+      "name": "Demo",
+      "email": "demo@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 97,
+      "name": "Demo1",
+      "email": "demo1@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 98,
+      "name": "Demo1",
+      "email": "demo1@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 99,
+      "name": "Demo1",
+      "email": "demo1@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 100,
+      "name": "Demo1",
+      "email": "demo1@gmail.com",
+      "age": 18
+    }
+  ],
+  "nextId": 102
+}
